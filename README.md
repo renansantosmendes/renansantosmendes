@@ -1,6 +1,6 @@
 # Renan Santos Mendes
 
-**Machine Learning Engineer @ Blip** · PhD in Mathematical and Computational Modeling (CEFET-MG) · Graduate Lecturer
+**Machine Learning Engineer @ Blip** · PhD in Mathematical and Computational Modeling (UFCI-MG) · Graduate Lecturer
 
 I design and build AI systems that hold up in production, with a focus on code quality, scalability, and interpretability. I also teach graduate-level courses in Machine Learning, Deep Learning, and Generative AI.
 
